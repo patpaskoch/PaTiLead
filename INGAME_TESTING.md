@@ -46,14 +46,22 @@ zählt ab `PT-GROUP-200`.
 ## Fenster
 
 - [ ] PT-LEAD-010 `/plead`, `/patilead` und `/plead toggle` blenden das Fenster ein und aus; `/plead show`, `/plead hide`
-- [ ] PT-LEAD-011 Fenster am Header verschieben (entsperrt)
+- [x] PT-LEAD-011 Fenster am Header verschieben (entsperrt)
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [x] PT-LEAD-012 Position bleibt nach `/reload`
   - ✅ VERIFIED 2026-11-08
   - Owner: /patitest 2× grün in-game (vor und nach /reload, 42 ok, 0 Fehler; 7 PaTi-Addons installiert)
-- [ ] PT-LEAD-013 Lock/Unlock (••• und `/plead lock` / `unlock`): gesperrt nicht verschiebbar
-- [ ] PT-LEAD-014 Größe (Scale) wirkt
-- [ ] PT-LEAD-015 Einstellungen öffnen (`/plead settings` und •••) und speichern: Pull-Buttons, Gruppeninfo, Notiz,
+- [x] PT-LEAD-013 Lock/Unlock (••• und `/plead lock` / `unlock`): gesperrt nicht verschiebbar
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-014 Größe (Scale) wirkt
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-015 Einstellungen öffnen (`/plead settings` und •••) und speichern: Pull-Buttons, Gruppeninfo, Notiz,
   Marker-Reihenfolge
+  - ✅ VERIFIED 2026-11-25
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [ ] PT-LEAD-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
 - [ ] PT-LEAD-017 Test Mode `/plead test` zeigt Beispieldaten
 - [ ] PT-LEAD-018 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
