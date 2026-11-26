@@ -45,7 +45,9 @@ zählt ab `PT-GROUP-200`.
 
 ## Fenster
 
-- [ ] PT-LEAD-010 `/plead`, `/patilead` und `/plead toggle` blenden das Fenster ein und aus; `/plead show`, `/plead hide`
+- [x] PT-LEAD-010 `/plead`, `/patilead` und `/plead toggle` blenden das Fenster ein und aus; `/plead show`, `/plead hide`
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [x] PT-LEAD-011 Fenster am Header verschieben (entsperrt)
   - ✅ VERIFIED 2026-11-25
   - Owner: auf der Testseite mit „Geht“ bestätigt.
@@ -62,30 +64,54 @@ zählt ab `PT-GROUP-200`.
   Marker-Reihenfolge
   - ✅ VERIFIED 2026-11-25
   - Owner: auf der Testseite mit „Geht“ bestätigt.
-- [ ] PT-LEAD-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
-- [ ] PT-LEAD-017 Test Mode `/plead test` zeigt Beispieldaten
-- [ ] PT-LEAD-018 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
-- [ ] PT-LEAD-020 `/plead reset` setzt die Position zurück; `/plead about`, `/plead changelog` ohne Fehler
+- [x] PT-LEAD-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-017 Test Mode `/plead test` zeigt Beispieldaten
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-018 Panel-Deckkraft 30–100 %: nur der Hintergrund ändert sich
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-020 `/plead reset` setzt die Position zurück; `/plead about`, `/plead changelog` ohne Fehler
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## SavedVariables
 
-- [ ] PT-LEAD-030 Einstellungen und Notiz bleiben nach `/reload` (`PaTiLeadDB`)
+- [x] PT-LEAD-030 Einstellungen und Notiz bleiben nach `/reload` (`PaTiLeadDB`)
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [x] PT-LEAD-031 Einstellungen bleiben nach Relog
   - ✅ VERIFIED 2026-11-10
   - Owner: 5 Spielsitzungen mit wiederholtem Einloggen, keine Auffälligkeiten
-- [ ] PT-LEAD-033 „Standard wiederherstellen“ setzt die Einstellungen zurück, Notiz bleibt
+- [x] PT-LEAD-033 „Standard wiederherstellen“ setzt die Einstellungen zurück, Notiz bleibt
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Sprachen
 
-- [ ] PT-LEAD-040 deDE: alle Texte deutsch
-- [ ] PT-LEAD-041 Sprache enUS in den Einstellungen: nach `/reload` englisch
-- [ ] PT-LEAD-042 zhCN/zhTW/koKR: Englisch als Rückfall, keine Schlüsselnamen oder Kästchen
-- [ ] PT-LEAD-043 Keine abgeschnittenen wichtigen Texte (deDE), auch der Tastenbelegungs-Hinweis
+- [x] PT-LEAD-040 deDE: alle Texte deutsch
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-041 Sprache enUS in den Einstellungen: nach `/reload` englisch
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-042 zhCN/zhTW/koKR: Englisch als Rückfall, keine Schlüsselnamen oder Kästchen
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-043 Keine abgeschnittenen wichtigen Texte (deDE), auch der Tastenbelegungs-Hinweis
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Marker
 
-- [ ] PT-LEAD-050 Alle 8 Marker setzen jeweils den richtigen Marker auf das aktuelle Ziel
-- [ ] PT-LEAD-051 Entfernen (Clear) nimmt den Marker vom Ziel
+- [x] PT-LEAD-050 Alle 8 Marker setzen jeweils den richtigen Marker auf das aktuelle Ziel
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-051 Entfernen (Clear) nimmt den Marker vom Ziel
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [x] PT-LEAD-052 Reset All entfernt alle acht Marker von allen Zielen
   - ❌ FAIL 2026-10-06
   - Owner: Klick auf „Alle entfernen“ setzt einen Totenkopf (auf dich); ein zweiter Klick nimmt ihn weg.
@@ -101,7 +127,9 @@ zählt ab `PT-GROUP-200`.
   - MANUAL RETEST REQUIRED
   - ✅ VERIFIED 2026-10-07
   - Owner: „na jetzt passt alles, kein Totenkopf mehr“.
-- [ ] PT-LEAD-053 Auswahl und Reihenfolge der Marker aus den Einstellungen gilt
+- [x] PT-LEAD-053 Auswahl und Reihenfolge der Marker aus den Einstellungen gilt
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Ready Check / Pull Timer
 
@@ -111,7 +139,9 @@ zählt ab `PT-GROUP-200`.
 - [ ] PT-LEAD-063 Pull 5
 - [ ] PT-LEAD-064 Pull 10
 - [ ] PT-LEAD-065 Ohne Gruppe, ohne Leitung/Assistent oder im Kampf: Klick auf Ready Check/Pull tut nichts
-- [ ] PT-LEAD-066 Pull-Buttons in den Einstellungen ausblendbar
+- [x] PT-LEAD-066 Pull-Buttons in den Einstellungen ausblendbar
+  - ✅ VERIFIED 2026-11-26
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Schafen (2026-11-18)
 
