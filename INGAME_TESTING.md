@@ -64,9 +64,10 @@ zählt ab `PT-GROUP-200`.
   Marker-Reihenfolge
   - ✅ VERIFIED 2026-11-25
   - Owner: auf der Testseite mit „Geht“ bestätigt.
-- [x] PT-LEAD-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`
+- ~~PT-LEAD-016 Collapse/Expand über •••, Zustand bleibt nach `/reload`~~
   - ✅ VERIFIED 2026-11-26
   - Owner: auf der Testseite mit „Geht“ bestätigt.
+  - RETIRED 2026-11-29 – Owner: Einklappen/Ausklappen nicht mehr im •••-Menü, nur über den Pfeil oben rechts (seit 2026-11-25); geprüft durch PT-SUITE-170
 - [x] PT-LEAD-017 Test Mode `/plead test` zeigt Beispieldaten
   - ✅ VERIFIED 2026-11-26
   - Owner: auf der Testseite mit „Geht“ bestätigt.
