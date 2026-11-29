@@ -1,6 +1,9 @@
 # Changelog
 
 Format: `## [Unreleased]` / `## [x.y.z] - YYYY-MM-DD` with Added, Changed, Fixed, Removed, Known Issues.
+### Fixed
+- Key bindings note (settings, README): the real path in the Forever client is ESC > Options > Controls > Key Bindings
+  (German: ESC > Optionen > Steuerung > Tastaturbelegung), reported by the owner 2026-11-29.
 History before this file: `git log`.
 
 ## [Unreleased] — planned 0.5.0

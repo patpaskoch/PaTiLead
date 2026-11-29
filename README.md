@@ -59,8 +59,8 @@ buttons and their marker, marker order, and the **Key bindings** note with the m
 
 Every marker, Clear and Show/Hide PaTiLead can get its own key in WoW's key binding menu:
 
-**ESC > Key Bindings > PaTiLead** (German client: **ESC > Tastaturbelegung > PaTiLead**; some clients:
-ESC > Options > Key Bindings). The exact path in the Forever client is not yet confirmed.
+**ESC > Options > Controls > Key Bindings > PaTiLead** (German client: **ESC > Optionen > Steuerung >
+Tastaturbelegung > PaTiLead**; path confirmed in the Forever client by the owner, 2026-11-29).
 
 PaTiLead never sets a key. Keys bound to the old PaTiGroup entries must be bound again under PaTiLead.
 

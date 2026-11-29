@@ -174,6 +174,9 @@ zählt ab `PT-GROUP-200`.
 - [ ] PT-LEAD-080 Einträge (alle 8 Marker, Entfernen, PaTiLead anzeigen/ausblenden) im WoW-Tastaturbelegungs-Menü unter
   „PaTiLead“
 - [ ] PT-LEAD-081 Der in den Einstellungen genannte Menüpfad stimmt (echten Pfad melden)
+  - ❌ FAIL 2026-11-29
+  - Owner: der echte Pfad ist „ESC > Optionen > Steuerung > Tastaturbelegung“; der Hinweis in den Einstellungen nennt
+    ihn jetzt so – bitte noch einmal nachsehen
 - [ ] PT-LEAD-082 Gesetzte Tasten funktionieren
 - [ ] PT-LEAD-083 Das Addon setzt keine Taste von selbst
 - [ ] PT-LEAD-084 Das Addon erstellt oder ändert kein Makro (`/plead debug` zeigt, ob `PaTiG_Reset` noch existiert)
