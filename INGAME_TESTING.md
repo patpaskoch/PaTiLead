@@ -164,39 +164,58 @@ zählt ab `PT-GROUP-200`.
 ## Rollen / Leader / Assist
 
 - [ ] PT-LEAD-070 Aktuelles Ziel mit seinem Marker wird angezeigt
+  - ❌ FAIL 2026-11-29
+  - Owner: auf der Testseite „Geht nicht“, ohne Notiz → Nachfrage
 - [ ] PT-LEAD-071 Gruppenleiter wird angezeigt
 - [ ] PT-LEAD-072 Assistenten werden angezeigt
 - [ ] PT-LEAD-073 Rollenanzahl stimmt und ändert sich bei Gruppenänderung
-- [ ] PT-LEAD-074 Notiz wird angezeigt und gespeichert (nur lokal)
+- [x] PT-LEAD-074 Notiz wird angezeigt und gespeichert (nur lokal)
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Keybindings
 
-- [ ] PT-LEAD-080 Einträge (alle 8 Marker, Entfernen, PaTiLead anzeigen/ausblenden) im WoW-Tastaturbelegungs-Menü unter
+- [x] PT-LEAD-080 Einträge (alle 8 Marker, Entfernen, PaTiLead anzeigen/ausblenden) im WoW-Tastaturbelegungs-Menü unter
   „PaTiLead“
-- [ ] PT-LEAD-081 Der in den Einstellungen genannte Menüpfad stimmt (echten Pfad melden)
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-081 Der in den Einstellungen genannte Menüpfad stimmt (echten Pfad melden)
   - ❌ FAIL 2026-11-29
   - Owner: der echte Pfad ist „ESC > Optionen > Steuerung > Tastaturbelegung“; der Hinweis in den Einstellungen nennt
     ihn jetzt so – bitte noch einmal nachsehen
-- [ ] PT-LEAD-082 Gesetzte Tasten funktionieren
-- [ ] PT-LEAD-083 Das Addon setzt keine Taste von selbst
-- [ ] PT-LEAD-084 Das Addon erstellt oder ändert kein Makro (`/plead debug` zeigt, ob `PaTiG_Reset` noch existiert)
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-082 Gesetzte Tasten funktionieren
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-083 Das Addon setzt keine Taste von selbst
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-084 Das Addon erstellt oder ändert kein Makro (`/plead debug` zeigt, ob `PaTiG_Reset` noch existiert)
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 
 ## Combat / Sicherheit
 
 - [x] PT-LEAD-090 Kein Lua-Fehler im Kampf
   - ✅ VERIFIED 2026-11-10
   - Owner: 3 Stunden gespielt inkl. Kampf, kein Lua-Fehler (PaTiTest sessionErrors 2026-11-10 19:40–23:01 leer)
-- [ ] PT-LEAD-091 Keine `ADDON_ACTION_BLOCKED` / `ADDON_ACTION_FORBIDDEN`
+- [x] PT-LEAD-091 Keine `ADDON_ACTION_BLOCKED` / `ADDON_ACTION_FORBIDDEN`
   - ❌ FAIL 2026-10-03
   - Owner sah im Kampf „Interface-Aktion auf Grund eines Addons fehlgeschlagen“ (Addon nicht genannt). `taint.log`
     (28.09., alter Name PaTiGroup) zeigt die Ursache im heutigen PaTiLead-Code: `Bar.lua` Paint → `Button:SetEnabled()`
     auf Ready Check/Pull im Kampf blockiert.
   - 🔧 FIX IMPLEMENTED 2026-10-03
   - `Bar.Paint` ändert die Buttons im Kampf nicht mehr; nach dem Kampf wird neu gezeichnet.
-  - MANUAL RETEST REQUIRED
-- [ ] PT-LEAD-092 `taint.log` (`/console taintLog 1`) ohne PaTiLead-Eintrag
-- [ ] PT-LEAD-093 Im Kampf: Ausblenden, Collapse, Test Mode gesperrt mit Hinweis; Marker-Reihenfolge und Größe
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-092 `taint.log` (`/console taintLog 1`) ohne PaTiLead-Eintrag
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
+- [x] PT-LEAD-093 Im Kampf: Ausblenden, Collapse, Test Mode gesperrt mit Hinweis; Marker-Reihenfolge und Größe
   werden erst nach dem Kampf angewendet
+  - ✅ VERIFIED 2026-11-29
+  - Owner: auf der Testseite mit „Geht“ bestätigt.
 - [ ] PT-LEAD-094 Marker funktionieren im Kampf
 
 ## Combined
